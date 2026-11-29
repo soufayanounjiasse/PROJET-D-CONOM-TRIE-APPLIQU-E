@@ -1,0 +1,9 @@
+critère,valeur du seuil,nombre d'observations,part (%)
+Levier h > h̄ = k/N,0.0055,676,33.8
+Levier h > 2k/N,0.011,121,6.1
+Levier h > 3k/N,0.0165,61,3.1
+Distance de Cook D > 1,1.0,0,0.0
+Distance de Cook D > 4/N,0.002,130,6.5
+|Dffit| > 2√(k/N),0.1484,130,6.5
+Observations avec au moins un |Dfbeta| > 2/√N,0.0447,431,21.6
+|Covratio − 1| > 3k/N,0.0165,123,6.2

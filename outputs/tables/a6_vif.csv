@@ -1,0 +1,28 @@
+,VIF
+Maison,3.36
+log_Surface,2.51
+Jardin,2.32
+Nb_occupants,2.09
+Période : 1975-2000,1.71
+Période : 1948-1974,1.64
+Chauffage : Gaz,1.6
+Période : 2001-2012,1.41
+Ballon_electrique,1.37
+Période : Après 2012,1.35
+Chauffage : PAC,1.34
+Nb_ecrans,1.31
+Chauffage : Bois,1.25
+Chauffage : Fioul,1.14
+Congelateur,1.1
+log_Revenu,1.1
+Animal_compagnie,1.07
+log_DJU,1.06
+Climatisation,1.05
+Panneaux_solaires,1.05
+Seche_linge,1.04
+Piscine,1.04
+Lave_vaisselle,1.04
+Voiture_electrique,1.03
+Thermostat_connecte,1.02
+Abonnement_streaming,1.01
+Velo,1.01

@@ -34,6 +34,8 @@ Les notebooks utilisent des chemins relatifs : ils s'exécutent depuis `notebook
 | A3 | 1.2 Statistiques descriptives | Membre 1 | Fait — `notebooks/02_statistiques_descriptives.ipynb` |
 | A4 | 1.3 Corrélations, rénové / non rénové | Membre 2 | Fait — `notebooks/03_correlations_renovation.ipynb` (préparé par Membre 1, à relire par Membre 2) |
 | A5 | 2.1 à 2.4 Modèle linéaire (simple, multiple, log, période de construction) | Membre 1 | Fait — `notebooks/04_modele_lineaire.ipynb` |
+| A6 | 3.1-3.2 Multicolinéarité, observations influentes | Membre 1 | Fait — `notebooks/05_diagnostics.ipynb` |
+| A7 | 4 et 4.1 Tests d'hypothèses, Chow maisons / appartements | Membre 1 | Fait — `notebooks/06_tests_inference.ipynb` |
 
 ## Conventions Git
 

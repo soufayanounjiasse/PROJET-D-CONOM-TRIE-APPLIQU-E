@@ -1,0 +1,11 @@
+modèle,ID,erreur,levier,distance de Cook,résidu studentisé
+niveau,315,Conso en MWh,0.0035,0.0013,-2.0529
+niveau,354,Surface = 9999,0.5011,0.1411,-1.2432
+niveau,1050,Conso en MWh,0.0029,0.0016,-2.4979
+niveau,1559,Conso en MWh,0.0024,0.0027,-3.5125
+niveau,1914,Surface = 9999,0.4966,0.7289,-2.8562
+log-log,315,Conso en MWh,0.0041,0.1012,-17.5771
+log-log,354,Surface = 9999,0.128,0.8421,-8.0693
+log-log,1050,Conso en MWh,0.0034,0.1127,-20.9097
+log-log,1559,Conso en MWh,0.0026,0.0887,-21.4626
+log-log,1914,Surface = 9999,0.1056,0.7218,-8.341
