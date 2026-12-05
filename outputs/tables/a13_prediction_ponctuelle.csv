@@ -1,0 +1,7 @@
+,0
+prédiction en log,10.1892
+exp(prédiction) — naïf (médiane conditionnelle),26614.7616
+Ψ de Duan = moyenne(exp(û)),1.0276
+Ψ normal = exp(σ̂²/2),1.028
+"prédiction corrigée (Duan), kWh/an",27348.0209
+"prédiction corrigée (normal), kWh/an",27358.8689

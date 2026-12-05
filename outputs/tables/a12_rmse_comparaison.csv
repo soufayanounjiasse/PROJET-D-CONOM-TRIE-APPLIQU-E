@@ -1,0 +1,5 @@
+modèle,"grand échantillon (n = 1 598, p = 31)","petit échantillon (n = 150, p = 527)",gain relatif vs MCO (grand),gain relatif vs MCO (petit)
+MCO,0.2443,0.3617,0.0,0.0
+Ridge (CV),0.2442,0.3042,0.0188,15.9052
+Lasso (α_min),0.2446,0.2817,-0.1265,22.1192
+Lasso (1-SE),0.2493,0.2697,-2.0527,25.4318

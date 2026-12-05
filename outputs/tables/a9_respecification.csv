@@ -1,0 +1,5 @@
+spécification,R²,Durbin-Watson,p Breusch-Godfrey (ordre 12)
+DJU seul,0.9483,0.3624,0.0
+DJU + tendance,0.9636,0.5116,0.0
+DJU + mois (indicatrices),0.9486,0.3555,0.0
+DJU + tendance + mois,0.964,0.4897,0.0

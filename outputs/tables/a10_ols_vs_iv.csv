@@ -1,0 +1,3 @@
+,coefficient,écart-type (robuste),IC 95 % bas,IC 95 % haut,effet en % : exp(β) − 1,économie d'énergie en % : 1 − exp(β)
+MCO,-0.0121,0.0118,-0.0352,0.011,-1.2039,1.2039
+VI (chèque),-0.1314,0.0429,-0.2154,-0.0474,-12.3136,12.3136

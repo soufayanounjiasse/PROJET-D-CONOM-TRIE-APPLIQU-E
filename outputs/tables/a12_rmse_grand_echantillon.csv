@@ -1,0 +1,5 @@
+modèle,RMSE test (log),RMSE apprentissage (log),nb de coefficients non nuls,norme L2 des coefficients
+MCO,0.24425,0.22959,31,0.38673
+Ridge (CV),0.2442,0.2296,31,0.38363
+Lasso (α_min),0.24456,0.23012,27,0.37964
+Lasso (1-SE),0.24926,0.23514,23,0.36662

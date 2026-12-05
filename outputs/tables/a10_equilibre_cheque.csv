@@ -1,0 +1,10 @@
+variable,moy. sans chèque,moy. avec chèque,écart standardisé,p-valeur (Welch)
+Surface_m2,94.1486,94.1487,0.0,1.0
+Nb_occupants,3.0956,3.1161,0.0155,0.766
+Maison,0.5607,0.5662,0.011,0.8319
+Revenu_kEUR,42.4275,42.3866,-0.002,0.9696
+Annee_construction,1969.2455,1967.8758,-0.0375,0.4729
+DJU,2407.152,2393.5153,-0.0396,0.4452
+Age_referent,51.8056,52.2444,0.0307,0.5459
+Proprietaire,0.5501,0.5499,-0.0004,0.9938
+Teletravail_jours,0.8573,0.7373,-0.0798,0.1202

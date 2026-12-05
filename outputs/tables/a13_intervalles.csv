@@ -1,0 +1,5 @@
+,borne basse (kWh),estimation (kWh),borne haute (kWh),écart-type en log,largeur (kWh),largeur relative (± % de l'estimation)
+IC 95 % de la consommation moyenne (MCO),25499.3346,27348.0209,29330.7357,0.0357,3831.4011,7.0049
+Intervalle de prévision 95 % (MCO),16703.4994,26614.7616,42407.0142,0.2375,25703.5148,48.2881
+IC 95 % moyenne (écart-type HC1),25516.949,27348.0209,29310.4887,0.0353,3793.5397,6.9357
+Intervalle de prévision (variance des maisons),16068.4323,26614.7616,44083.052,0.2573,28014.6197,52.6299

@@ -1,0 +1,9 @@
+,logit,probit,rapport logit / probit,p logit,p probit
+Intercept,-4.5909,-2.663,1.724,0.0,0.0
+Proprietaire,1.6639,0.982,1.6944,0.0,0.0
+log_Revenu,0.6688,0.3895,1.7171,0.0,0.0
+Age_referent,-0.0177,-0.0108,1.6459,0.0,0.0
+Maison,0.589,0.354,1.6641,0.0001,0.0
+log_Surface,0.0996,0.0562,1.7711,0.5499,0.5639
+Avant1975,0.504,0.2875,1.7529,0.0,0.0
+Cheque_renovation,1.5963,0.9464,1.6867,0.0,0.0

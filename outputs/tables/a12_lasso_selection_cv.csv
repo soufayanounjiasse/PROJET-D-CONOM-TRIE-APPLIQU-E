@@ -1,0 +1,32 @@
+,coef Lasso α_min,coef Lasso α_1se,coef MCO,éliminée (α_min),éliminée (α_1se)
+log_Surface,0.31912,0.31878,0.31914,False,False
+Nb_occupants,0.09566,0.09675,0.09542,False,False
+Maison,0.0188,0.01416,0.01884,False,False
+log_DJU,0.08722,0.07974,0.0882,False,False
+log_Revenu,0.02971,0.02384,0.03039,False,False
+Proprietaire,-0.02384,-0.0118,-0.02583,False,False
+Age_referent,0.00409,0.0,0.00511,False,True
+Teletravail_jours,0.04338,0.0379,0.04405,False,False
+Piscine,0.02396,0.0193,0.02463,False,False
+Voiture_electrique,0.02672,0.02085,0.02755,False,False
+Climatisation,0.01973,0.01151,0.02084,False,False
+Seche_linge,0.02532,0.01942,0.02609,False,False
+Congelateur,0.02541,0.02126,0.02591,False,False
+Ballon_electrique,0.03333,0.01938,0.03516,False,False
+Panneaux_solaires,-0.02834,-0.02125,-0.02933,False,False
+Thermostat_connecte,-0.01146,-0.00417,-0.01241,False,False
+Lave_vaisselle,0.01162,0.00575,0.01244,False,False
+Nb_ecrans,0.01627,0.0117,0.017,False,False
+Animal_compagnie,0.00188,0.0,0.00266,False,True
+Jardin,0.00056,0.0,0.00117,False,True
+Velo,-0.00056,-0.0,-0.00114,False,True
+Abonnement_streaming,-0.00289,-0.0,-0.00361,False,True
+Renovation,0.00029,0.0,0.00129,False,True
+Chauf_Bois,0.03578,0.02584,0.03708,False,False
+Chauf_Fioul,0.01699,0.01039,0.01774,False,False
+Chauf_Gaz,0.02881,0.01177,0.03106,False,False
+Chauf_PAC,-0.09963,-0.10331,-0.09914,False,False
+Per_1948-1974,-0.00592,0.0,-0.00891,False,True
+Per_1975-2000,-0.05047,-0.0373,-0.05342,False,False
+Per_2001-2012,-0.05474,-0.04174,-0.05736,False,False
+Per_Après 2012,-0.06178,-0.05168,-0.06386,False,False

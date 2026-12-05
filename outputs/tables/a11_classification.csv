@@ -1,0 +1,4 @@
+,taux de bonnes prédictions,sensibilité,spécificité,référence (prédire toujours 0)
+logit,0.7352,0.518,0.8587,0.6376
+probit,0.7342,0.518,0.8571,0.6376
+MPL,0.7337,0.4972,0.8681,0.6376

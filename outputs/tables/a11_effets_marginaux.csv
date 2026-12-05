@@ -1,0 +1,8 @@
+,MPL (coefficient),logit AME,probit AME,logit au point moyen,probit au point moyen,p (logit AME)
+Proprietaire,0.3011,0.291,0.2902,0.3627,0.3553,0.0
+log_Revenu,0.115,0.117,0.1151,0.1458,0.1409,0.0
+Age_referent,-0.0031,-0.0031,-0.0032,-0.0039,-0.0039,0.0
+Maison,0.101,0.103,0.1046,0.1284,0.1281,0.0
+log_Surface,0.0203,0.0174,0.0166,0.0217,0.0203,0.5498
+Avant1975,0.0855,0.0881,0.085,0.1099,0.104,0.0
+Cheque_renovation,0.2998,0.2792,0.2797,0.348,0.3424,0.0
